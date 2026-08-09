@@ -205,7 +205,7 @@
     <div class="hero">
       <h1>📖 Benutzerhandbuch</h1>
       <p>Vollständige Anleitung zur EÜR-App Pro — GoBD-konforme Einnahmen-Überschuss-Rechnung für Kleinunternehmer und Freiberufler.</p>
-      <span class="version-badge">Version 1.4.4 · Stand Juli 2026</span>
+      <span class="version-badge">Version 1.4.11 · Stand August 2026</span>
     </div>
 
     <!-- 1. ERSTE SCHRITTE -->
@@ -434,31 +434,21 @@
     <section id="anlagegueter">
       <h2>🏛 6. Anlagegüter &amp; AfA</h2>
       <p>Wirtschaftsgüter mit einer Nutzungsdauer von mehr als einem Jahr (Laptop, Drucker, Fahrzeug, Flugzeug …) dürfen steuerlich nicht sofort als Ausgabe abgesetzt werden. Sie werden über mehrere Jahre <strong>abgeschrieben</strong> (AfA = Absetzung für Abnutzung).</p>
+      <div class="hint hint-warn">Die App stellt eine Plattform zur Erfassung und Buchung von Abschreibungen bereit. Den AfA-Betrag ermitteln Sie selbst — z.&nbsp;B. anhand der amtlichen AfA-Tabelle des BMF oder gemeinsam mit Ihrem Steuerberater. Die App übernimmt Ihren eingetragenen Betrag und bucht ihn als Betriebsausgabe in die EÜR.</div>
 
       <h3 id="afa-erfassen">Neues Anlagegut erfassen</h3>
       <p>Im Menü auf <strong>„🏛 Anlagegüter"</strong> klicken, dann <strong>„+ Neues Anlagegut"</strong>.</p>
       <table>
         <tr><th>Feld</th><th>Beschreibung</th></tr>
-        <tr><td>Bezeichnung</td><td>Name des Wirtschaftsguts, z.B. „MacBook Pro 15″"</td></tr>
+        <tr><td>Bezeichnung</td><td>Name des Wirtschaftsguts, z.B. „Drucker"</td></tr>
         <tr><td>Kaufdatum</td><td>Datum der Anschaffung</td></tr>
-        <tr><td>Kaufpreis</td><td>Netto-Anschaffungskosten</td></tr>
-        <tr><td>Methode</td><td><strong>Linear</strong>: gleichmäßige Abschreibung über die Nutzungsdauer · <strong>GWG</strong>: Sofortabschreibung (nur bis 800 € netto)</td></tr>
-        <tr><td>Nutzungsdauer</td><td>Anzahl Jahre laut AfA-Tabelle des Finanzamts. Vorlagen für häufige Güter wählbar.</td></tr>
-        <tr><td>Kategorie / Notizen</td><td>Optional</td></tr>
+        <tr><td>Gesamtbetrag</td><td>Anschaffungskosten (als Kleinunternehmer: Bruttobetrag)</td></tr>
+        <tr><td>AfA-Betrag (dieses Jahr)</td><td>Den jährlichen Abschreibungsbetrag tragen Sie selbst ein — z.&nbsp;B. ermittelt anhand der AfA-Tabelle des BMF oder gemeinsam mit Ihrem Steuerberater</td></tr>
+        <tr><td>Kategorie / Notizen</td><td>Optional — frei wählbar</td></tr>
       </table>
 
-      <div class="card">
-        <h4>Vorlagen für typische Anlagegüter</h4>
-        <p>Über das Dropdown „Vorlage verwenden" werden Nutzungsdauer und Bezeichnung automatisch befüllt: Laptop/PC (3 J.), PKW (6 J.), Büromöbel (13 J.), Flugzeug (12 J.), GWG Sofortabschreibung und weitere.</p>
-      </div>
-
-      <h3 id="afa-buchen">AfA berechnen &amp; als Ausgabe buchen</h3>
-      <p>Die App berechnet die jährliche Abschreibung automatisch — mit anteiliger Berechnung im Kaufjahr (pro rata temporis).</p>
-      <div class="hint hint-info">
-        <strong>Beispiel:</strong> MacBook Pro, 2.300 € netto, 3 Jahre Nutzungsdauer, Kauf am 14. Juli.<br>
-        Im Kaufjahr verbleiben 6 Monate → AfA = 2.300 ÷ 3 × 6/12 = <strong>383,33 €</strong><br>
-        In den Folgejahren je <strong>766,67 €</strong> bis zum Restbuchwert 0.
-      </div>
+      <h3 id="afa-buchen">AfA als Ausgabe buchen</h3>
+      <p>Den AfA-Betrag ermitteln Sie selbst — z.&nbsp;B. anhand der amtlichen AfA-Tabelle des BMF oder gemeinsam mit Ihrem Steuerberater. Den errechneten Jahresbetrag tragen Sie direkt im Anlagegut-Dialog ein. Die App übernimmt diesen Betrag und bucht ihn als Betriebsausgabe in die EÜR.</p>
       <div class="steps">
         <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Jahr wählen</strong><p>Dropdown oben rechts in der Anlagegüter-Ansicht</p></div></div>
         <div class="step"><div class="step-num">2</div><div class="step-body"><strong>„📒 AfA als Ausgabe buchen" klicken</strong><p>Bestätigungsdialog zeigt alle noch nicht gebuchten Positionen</p></div></div>
@@ -467,12 +457,12 @@
       <div class="hint hint-ok">Bereits gebuchte Anlagegüter werden nicht doppelt gebucht. Neue Güter können jederzeit nachgebucht werden, ohne bereits gebuchte zu berühren.</div>
 
       <div class="card">
-        <h4>GWG – Geringwertige Wirtschaftsgüter</h4>
-        <p>Güter bis <strong>800 € netto</strong> können als GWG im Kaufjahr vollständig sofortabgeschrieben werden. Methode „GWG" wählen — die AfA beträgt dann 100 % im Kaufjahr.</p>
+        <h4>Sofortabschreibung</h4>
+        <p>Bei geringwertigen Wirtschaftsgütern (bis 800&nbsp;€ netto) kann der volle Betrag im Kaufjahr abgesetzt werden. Tragen Sie in diesem Fall den gesamten Anschaffungsbetrag als AfA-Betrag ein. Ob und unter welchen Voraussetzungen eine Sofortabschreibung für Ihr Gut zulässig ist, prüfen Sie bitte selbst oder mit Ihrem Steuerberater.</p>
       </div>
 
       <div class="hint hint-info">
-        <strong>📂 Anlage AVEÜR – Ausfüllhilfe:</strong> Zum Jahresabschluss benötigen Sie das Anlagenverzeichnis als Pflichtbeilage zur Anlage EÜR. Die EÜR-App Pro erstellt eine <strong>Ausfüllhilfe</strong> aus Ihren erfassten Anlagegütern — mit allen relevanten Werten (Kaufdatum, Anschaffungskosten, Nutzungsdauer, AfA-Betrag, Buchwert Anfang/Ende) sowie einer Übersicht der Kennzahlen Kz 130 und Kz 132 für die Anlage EÜR. Die Werte tragen Sie anschließend selbst in das ELSTER-Formular ein — eine direkte Übermittlung an ELSTER ist in dieser App nicht vorgesehen.<br><br>
+        <strong>📂 Anlage AVEÜR – Ausfüllhilfe:</strong> Zum Jahresabschluss benötigen Sie das Anlagenverzeichnis als Pflichtbeilage zur Anlage EÜR. Die EÜR-App Pro erstellt eine <strong>Ausfüllhilfe</strong> aus Ihren erfassten Anlagegütern — mit allen relevanten Werten (Kaufdatum, Anschaffungskosten, AfA-Betrag, Buchwert Anfang/Ende) sowie einer Übersicht der Kennzahlen Kz 130 und Kz 132 für die Anlage EÜR. Die Werte tragen Sie anschließend selbst in das ELSTER-Formular ein — eine direkte Übermittlung an ELSTER ist in dieser App nicht vorgesehen.<br><br>
         <strong>Wo finden?</strong> Menü → <strong>📋 Steuererklärung → Tab „📂 Anlage AVEÜR"</strong> — oder direkt in der Anlagegüter-Ansicht über den Button <strong>„📄 Anlage AVEÜR drucken"</strong>.
       </div>
     </section>
@@ -686,7 +676,7 @@
       <div class="card">
         <h4>Was enthält die Ausfüllhilfe?</h4>
         <ul>
-          <li>Vollständiges Anlagenverzeichnis: Bezeichnung, Kaufdatum, Anschaffungskosten, Nutzungsdauer, Methode, AfA-Betrag, Buchwert Anfang und Ende</li>
+          <li>Vollständiges Anlagenverzeichnis: Bezeichnung, Kaufdatum, Anschaffungskosten, AfA-Betrag, Buchwert Anfang und Ende</li>
           <li>Übersicht der Kennzahlen: <strong>Kz 130</strong> (lineare AfA) und <strong>Kz 132</strong> (GWG-Sofortabschreibung) — getrennt ausgewiesen</li>
           <li>Stammdaten (Name, Steuernummer, Finanzamt, Jahr)</li>
         </ul>
@@ -792,7 +782,7 @@
       <div class="steps">
         <div class="step"><div class="step-num">1</div><div class="step-body"><strong>Backup erstellen</strong><p>Einstellungen → Datenspeicherung → Backup jetzt erstellen</p></div></div>
         <div class="step"><div class="step-num">2</div><div class="step-body"><strong>Beleg-Ordner kopieren</strong><p>Den Beleg-Ordner vollständig auf den neuen PC übertragen. Den aktuellen Pfad sehen Sie unter Einstellungen → Speicher. Standard ist z.&nbsp;B. <kbd>C:\Users\IhrName\AppData\Roaming\EÜR-App\MeinBetrieb\Belege\</kbd>.</p></div></div>
-        <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Dateien übertragen</strong><p>.exe und Backup-Datei auf den neuen PC kopieren.</p></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-body"><strong>Backup-Datei übertragen</strong><p>Die Backup-Datei (<kbd>.db</kbd>) auf den neuen PC kopieren.</p></div></div>
         <div class="step"><div class="step-num">4</div><div class="step-body"><strong>App im Microsoft Store neu installieren</strong><p>Im Microsoft Store unter „Meine Bibliothek" die EÜR-App Pro erneut installieren.</p></div></div>
         <div class="step"><div class="step-num">5</div><div class="step-body"><strong>Backup wiederherstellen</strong><p>Einstellungen → Datenspeicherung → Backup wiederherstellen → Datei wählen → App neu starten.</p></div></div>
         <div class="step"><div class="step-num">6</div><div class="step-body"><strong>Beleg-Ordner einstellen</strong><p>Einstellungen → Speicher → Ordner wählen → auf den kopierten Beleg-Ordner zeigen.</p></div></div>
