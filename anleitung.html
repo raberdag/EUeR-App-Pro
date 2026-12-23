@@ -168,6 +168,7 @@
       <li class="sub"><a href="#rechnung-mahnung">Mahnungen</a></li>
       <li class="sub"><a href="#rechnung-storno">Storno</a></li>
       <li><a href="#kunden">4. Kunden</a></li>
+      <li><a href="#einnahmen">Einnahmen ohne Rechnung</a></li>
       <li><a href="#ausgaben">5. Ausgaben &amp; Belegfotos</a></li>
       <li class="sub"><a href="#ausgaben-belegnummer">Belegnummern</a></li>
       <li class="sub"><a href="#ausgaben-belegfotos">Belegfotos &amp; Scanner</a></li>
@@ -205,7 +206,7 @@
     <div class="hero">
       <h1>📖 Benutzerhandbuch</h1>
       <p>Vollständige Anleitung zur EÜR-App Pro — GoBD-konforme Einnahmen-Überschuss-Rechnung für Kleinunternehmer und Freiberufler.</p>
-      <span class="version-badge">Version 1.4.11 · Stand August 2026</span>
+      <span class="version-badge">Version 1.4.12 · Stand Januar 2027</span>
     </div>
 
     <!-- 1. ERSTE SCHRITTE -->
@@ -229,7 +230,7 @@
         <tr><td>Telefon / E-Mail</td><td>Kontaktdaten auf der Rechnung</td><td><span class="badge badge-green">Empfohlen</span></td></tr>
         <tr><td>Steuernummer</td><td>Erscheint in der Fußzeile jeder Rechnung</td><td><span class="badge badge-red">Ja</span></td></tr>
         <tr><td>Bank / IBAN / BIC</td><td>Bankverbindung in der Rechnungsfußzeile</td><td><span class="badge badge-red">Ja</span></td></tr>
-        <tr><td>Rechnungspräfix</td><td>Standard „RE" → Rechnungen heißen RE2026-0001</td><td><span class="badge badge-green">Optional</span></td></tr>
+        <tr><td>Rechnungspräfix</td><td>Standard „RE" → Rechnungen heißen RE2027-0001</td><td><span class="badge badge-green">Optional</span></td></tr>
       </table>
       <div class="hint hint-ok">Nach dem Ausfüllen unbedingt <strong>„Einstellungen speichern"</strong> klicken!</div>
     </section>
@@ -285,7 +286,7 @@
       <div class="hint hint-info">Neue Kunden werden automatisch in die Kundenliste aufgenommen. Mit der <kbd>Enter</kbd>-Taste springen Sie bequem von Feld zu Feld.</div>
 
       <h3 id="rechnung-nummern">Rechnungsnummern</h3>
-      <p>Die App vergibt Rechnungsnummern automatisch im Format <kbd>RE2026-0001</kbd>, <kbd>RE2026-0002</kbd> usw. Das Jahr in der Nummer richtet sich immer nach dem gewählten <strong>Rechnungsdatum</strong> — nicht nach dem heutigen Datum.</p>
+      <p>Die App vergibt Rechnungsnummern automatisch im Format <kbd>RE2027-0001</kbd>, <kbd>RE2027-0002</kbd> usw. Das Jahr in der Nummer richtet sich immer nach dem gewählten <strong>Rechnungsdatum</strong> — nicht nach dem heutigen Datum.</p>
       <div class="card">
         <h4>Jahreswechsel — wichtig zu wissen</h4>
         <p>Die Zähler laufen pro Kalenderjahr getrennt. Eine Rechnung mit Datum 07.01.2027 erhält die Nummer <kbd>RE2027-0001</kbd> — unabhängig davon, wann Sie die Rechnung eingeben. Im nächsten Jahr beginnt die Nummerierung automatisch bei 0001.</p>
@@ -307,7 +308,7 @@
         <li><strong>Überweisung</strong> — Zahlung per Banküberweisung.</li>
         <li><strong>PayPal</strong> — Zahlung per PayPal.</li>
       </ul>
-      <p>Nach der Auswahl fragt die App nach dem Zahlungsdatum. Die gewählte Zahlungsart erscheint anschließend auf der PDF-Rechnung (z.B. <em>„Betrag per Überweisung erhalten am 14.07.2026."</em>).</p>
+      <p>Nach der Auswahl fragt die App nach dem Zahlungsdatum. Die gewählte Zahlungsart erscheint anschließend auf der PDF-Rechnung (z.B. <em>„Betrag per Überweisung erhalten am 14.07.2027."</em>).</p>
       <p>Alternativ können Sie eine Rechnung öffnen und dort den Button <strong>„💳 Bezahlt ▾"</strong> verwenden — er bietet dieselbe Zahlungsart-Auswahl.</p>
       <p>Mit <strong>„↩ Offen"</strong> lässt sich die Bezahlt-Markierung rückgängig machen (bei Barzahlung wird automatisch eine Gegenbuchung im Kassenbuch erstellt).</p>
       <p>Rechnungen älter als 30 Tage ohne Zahlung werden automatisch <span class="badge badge-red">Überfällig</span> markiert. Maßgeblich ist das Datum der tatsächlichen Zahlung (Zufluss-Prinzip § 11 EStG).</p>
@@ -352,6 +353,32 @@
       <p>Unter <strong>🏆 Kunden-Statistik</strong> sehen Sie Umsatz, Anzahl Rechnungen und Anteil am Jahresumsatz pro Kunde.</p>
     </section>
 
+    <!-- EINNAHMEN OHNE RECHNUNG -->
+    <section id="einnahmen">
+      <h2>💶 Einnahmen ohne Rechnung</h2>
+      <p>Nicht jede Einnahme beruht auf einer eigenen Rechnung. Typische Beispiele sind <strong>Auszahlungen von App-Stores</strong> (Microsoft Store, Google Play, Apple) oder Tantiemen. Solche Einnahmen erfassen Sie im Menüpunkt <strong>Einnahmen</strong> (zwischen „Kunden“ und „Ausgaben“).</p>
+
+      <h3 id="einnahmen-erfassen">Einnahme erfassen</h3>
+      <ol>
+        <li>Menüpunkt <strong>Einnahmen</strong> öffnen und <strong>＋ Neue Einnahme</strong> klicken.</li>
+        <li><strong>Datum der Gutschrift</strong> eintragen — das ist der Tag, an dem das Geld auf Ihrem Konto eingegangen ist (Zuflussprinzip). Dieses Datum bestimmt auch das Steuerjahr.</li>
+        <li><strong>Quelle</strong> wählen oder eintippen (z. B. „Microsoft Store“), <strong>Beschreibung</strong> und <strong>Betrag</strong> eintragen. Beleg-Nr. und Notiz sind optional.</li>
+        <li>Speichern. Die Einnahme erscheint sofort in der EÜR, im Dashboard und in den Exporten.</li>
+      </ol>
+      <div class="hint hint-info">In der Anlage EÜR werden diese Einnahmen zusammen mit Ihren Rechnungen unter <strong>Kz 111</strong> (Betriebseinnahmen) ausgewiesen. Bei Kleinunternehmern zählen sie auch zur Umsatzgrenze von 25.000 € bzw. 100.000 €.</div>
+      <div class="hint hint-warn">Bei <strong>Regelbesteuerung</strong> werden diese Einnahmen ohne Umsatzsteuer erfasst und erscheinen nicht in der Umsatzsteuer-Voranmeldung. Klären Sie die umsatzsteuerliche Behandlung im Zweifel mit Ihrem Finanzamt oder Steuerberater.</div>
+
+      <h3 id="einnahmen-storno">Einnahmen korrigieren (GoBD-konform)</h3>
+      <p>Wie bei Rechnungen und Ausgaben gilt: Gespeicherte Einnahmen können <strong>nicht bearbeitet</strong> werden.</p>
+      <table>
+        <tr><th>Situation</th><th>Was tun?</th></tr>
+        <tr><td>Tippfehler am Tag der Erfassung</td><td><span class="badge badge-red">Löschen</span> — nur am selben Tag möglich, danach neu erfassen</td></tr>
+        <tr><td>Fehler wurde später bemerkt</td><td><span class="badge badge-red">Stornieren</span> — erstellt eine Gegenbuchung mit negativem Betrag. Das Original bleibt sichtbar (grau, durchgestrichen)</td></tr>
+        <tr><td>Betrag oder Angabe war falsch</td><td><span class="badge badge-blue">Korrigieren</span> — storniert die alte Buchung und öffnet den Dialog für die richtige Buchung mit den bisherigen Werten</td></tr>
+      </table>
+      <div class="hint hint-warn">Eine Storno-Buchung kann nicht erneut storniert oder gelöscht werden, und eine bereits stornierte Einnahme ist gesperrt. So bleibt die Buchungshistorie lückenlos nachvollziehbar.</div>
+    </section>
+
     <!-- 5. AUSGABEN -->
     <section id="ausgaben">
       <h2>💸 5. Ausgaben &amp; Belegfotos</h2>
@@ -385,7 +412,7 @@
 
       <div class="card">
         <h4>Internes Belegnummern-System (ER-JJJJ-XXX)</h4>
-        <p>Das Eingabefeld zeigt immer die nächste verfügbare interne Nummer als Vorschlag, z.B. <kbd>ER-2026-003</kbd>. Sie haben drei Möglichkeiten:</p>
+        <p>Das Eingabefeld zeigt immer die nächste verfügbare interne Nummer als Vorschlag, z.B. <kbd>ER-2027-003</kbd>. Sie haben drei Möglichkeiten:</p>
         <ul style="margin-top: 0.5rem;">
           <li><strong>Vorschlag übernehmen:</strong> Im leeren Feld <kbd>Enter</kbd> drücken — die Nummer wird automatisch eingetragen und der Cursor springt zum nächsten Feld.</li>
           <li><strong>Feld leer lassen:</strong> Beim Speichern wird die vorgeschlagene Nummer automatisch übernommen.</li>
@@ -509,8 +536,8 @@
       <p>Oben rechts das Auswertungsjahr wählen. Die EÜR kann als <strong>PDF oder Excel</strong> exportiert werden.</p>
 
       <h3>ELSTER-Ausfüllhilfe</h3>
-      <p>Das EÜR-PDF enthält am Ende eine Tabelle mit den offiziellen <strong>ELSTER-Zeilennummern</strong> der aktuellen Anlage EÜR. Für jede Zeile ist der entsprechende Betrag direkt zugeordnet — so lassen sich die Werte einfach in ELSTER übertragen.</p>
-      <div class="hint hint-info">Beispiele: Zeile 12 = Betriebseinnahmen · Zeile 57 = Reisekosten · Zeile 77 = AfA · Zeile 97 = Gewinn/Verlust</div>
+      <p>Das EÜR-PDF enthält am Ende eine Tabelle mit den offiziellen <strong>Kennzahlen (Kz)</strong> der aktuellen Anlage EÜR. Für jede Kennzahl ist der entsprechende Betrag direkt zugeordnet — so lassen sich die Werte einfach in ELSTER übertragen.</p>
+      <div class="hint hint-info">Beispiele: Kz 111 = Betriebseinnahmen (Kleinunternehmer) · Kz 130 = AfA · Kz 199 = Summe Betriebsausgaben · Kz 219 = Gewinn/Verlust. Die Kennzahlen bleiben von Jahr zu Jahr stabil, die Zeilennummern im Formular können sich verschieben.</div>
       <div class="hint hint-ok"><strong>Tipp:</strong> Am Jahresende einen Export erstellen und mindestens 10 Jahre aufbewahren (GoBD-Pflicht).</div>
       <img src="img/screenshot-eür.png" alt="EÜR monatliche Übersicht" class="screenshot">
       <p class="screenshot-caption">EÜR-Auswertung mit monatlichen Einnahmen, Ausgaben und Überschuss</p>
@@ -549,7 +576,7 @@
           <li><strong>Telefon / E-Mail</strong> — Kontaktdaten im Briefkopf</li>
           <li><strong>Steuernummer</strong> — Pflichtangabe in der Fußzeile</li>
           <li><strong>Bank / IBAN / BIC</strong> — Zahlungsinfos in der Fußzeile</li>
-          <li><strong>Rechnungspräfix</strong> — Standard „RE", erzeugt Nummern wie RE2026-0001</li>
+          <li><strong>Rechnungspräfix</strong> — Standard „RE", erzeugt Nummern wie RE2027-0001</li>
           <li><strong>§19-Hinweis</strong> — Text unter jeder Rechnung (anpassbar)</li>
         </ul>
       </div>
@@ -578,15 +605,15 @@
           <tr><td>GWG (Sofortabschr.)</td><td>Kz 132</td><td>Geräte 250–800 € netto</td></tr>
           <tr><td>Miete / Büro</td><td>Kz 150</td><td>Büroraum, Schulungsraum, Hangar</td></tr>
           <tr><td>Homeoffice</td><td>Kz 163</td><td>6 €/Tag, max. 1.260 €/Jahr</td></tr>
-          <tr><td>Fahrtkosten</td><td>Kz 144</td><td>Kfz-Kosten, km-Pauschale</td></tr>
+          <tr><td>Fahrtkosten</td><td>Kz 147</td><td>km-Pauschale für das Privat-Kfz</td></tr>
           <tr><td>Reisekosten</td><td>Kz 221</td><td>Übernachtung, Verpflegung</td></tr>
-          <tr><td>Bewirtungskosten</td><td>Kz 165</td><td>Geschäftsessen (70 % abziehbar)</td></tr>
+          <tr><td>Bewirtungskosten</td><td>Kz 175</td><td>Geschäftsessen (70 % abziehbar; die 30 % stehen in Kz 165)</td></tr>
           <tr><td>Werbekosten</td><td>Kz 224</td><td>Website, Flyer, Anzeigen</td></tr>
           <tr><td>Büromaterial</td><td>Kz 229</td><td>Papier, Porto, Fachliteratur</td></tr>
           <tr><td>Telekommunikation</td><td>Kz 280</td><td>Telefon, Handy, Internet</td></tr>
           <tr><td>Fortbildung</td><td>Kz 281</td><td>Kurse, Seminare, Lizenzerneuerungen</td></tr>
-          <tr><td>Versicherungen</td><td>Kz 239</td><td>Berufs- und Betriebshaftpflicht</td></tr>
-          <tr><td>Beiträge / Gebühren</td><td>Kz 238</td><td>AOPA, LBA-Gebühren, Kammern</td></tr>
+          <tr><td>Versicherungen</td><td>Kz 223</td><td>Berufs- und Betriebshaftpflicht</td></tr>
+          <tr><td>Beiträge / Gebühren</td><td>Kz 223</td><td>AOPA, LBA-Gebühren, Kammern</td></tr>
           <tr><td>Rechts- und Steuerberatung</td><td>Kz 194</td><td>Steuerberater, Anwalt</td></tr>
           <tr><td>Software / KI-Tools / EDV</td><td>Kz 183</td><td>Software-Abos, KI-Tools (z.B. Claude AI)</td></tr>
           <tr><td>Betriebsausgaben / Sonstige</td><td>Kz 183</td><td>Sammelposten für alles übrige</td></tr>
@@ -618,7 +645,7 @@
       </div>
       <div class="card">
         <h4>Manuelles Backup</h4>
-        <p>„💾 Backup jetzt erstellen" klicken und Zielordner wählen. Dateiname z.B. <kbd>euer_backup_2026-06-30_14-35.db</kbd>. Empfehlung: vor Jahresabschluss und vor App-Updates.</p>
+        <p>„💾 Backup jetzt erstellen" klicken und Zielordner wählen. Dateiname z.B. <kbd>euer_backup_2027-06-30_14-35.db</kbd>. Empfehlung: vor Jahresabschluss und vor App-Updates.</p>
       </div>
       <div class="card">
         <h4>Backup wiederherstellen</h4>
@@ -661,13 +688,13 @@
       <p>Die EÜR-Ansicht gliedert sich in 7 amtliche Abschnitte:</p>
       <table>
         <tr><th>Abschnitt</th><th>Enthält Kennzahlen</th></tr>
-        <tr><td>Betriebseinnahmen</td><td>Kz 111, 140, 160</td></tr>
+        <tr><td>Betriebseinnahmen</td><td>Kz 111, 141, 102</td></tr>
         <tr><td>Fremdleistungen &amp; Personal</td><td>Kz 110, 120</td></tr>
         <tr><td>Abschreibungen (AfA)</td><td>Kz 130, 131, 132</td></tr>
         <tr><td>Raumkosten</td><td>Kz 150, 163</td></tr>
-        <tr><td>Fahrt- &amp; Reisekosten</td><td>Kz 144, 221</td></tr>
-        <tr><td>Repräsentation</td><td>Kz 165, 166</td></tr>
-        <tr><td>Sonstige Betriebsausgaben</td><td>Kz 183, 194, 224, 229, 238, 239, 280, 281</td></tr>
+        <tr><td>Fahrt- &amp; Reisekosten</td><td>Kz 147, 221</td></tr>
+        <tr><td>Repräsentation</td><td>Kz 174, 175, 165</td></tr>
+        <tr><td>Sonstige Betriebsausgaben</td><td>Kz 183, 194, 223, 224, 229, 280, 281</td></tr>
       </table>
       <div class="hint hint-warn">Die Anlage EÜR wird in ELSTER als eigene elektronische Anlage übermittelt. Diese App berechnet und druckt die Werte — die Übermittlung an ELSTER nehmen Sie direkt in ELSTER vor.</div>
 
@@ -805,7 +832,7 @@
 
 <footer>
   <p style="margin-bottom: 0.5rem;">Dieses Handbuch dient ausschließlich der Softwarebedienung und stellt keine rechtliche oder steuerliche Beratung dar.</p>
-  <p>© 2026 Andreas Schlagintweit &nbsp;·&nbsp;
+  <p>© 2026–2027 Andreas Schlagintweit &nbsp;·&nbsp;
     <a href="index.html">Startseite</a> &nbsp;·&nbsp;
     <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
     <a href="datenschutz.html">Datenschutz</a>
